@@ -1,0 +1,18 @@
+select
+  id,
+  line_no,
+  card_name,
+  set_abbr,
+  card_num,
+  lang,
+  quantity,
+  price_jpy,
+  purchase_date,
+  store,
+  notes,
+  flags,
+  confidence,
+  review_status
+from public.purchase_drafts
+where purchase_source_id = '{{ tbl_sources.selectedRow.id }}'
+order by line_no asc;

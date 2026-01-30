@@ -1,0 +1,13 @@
+select
+  id,
+  received_at,
+  source_system,
+  raw_from,
+  raw_subject,
+  parse_status,
+  parse_error,
+  order_no
+from public.purchase_sources
+where source_type = 'japan_email'
+order by received_at desc
+limit 200;

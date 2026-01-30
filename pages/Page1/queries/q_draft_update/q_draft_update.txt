@@ -1,0 +1,13 @@
+update public.purchase_drafts
+set
+  card_name     = {{ card_name }},
+  set_abbr      = {{ set_abbr }},
+  card_num      = {{ card_num }},
+  lang          = {{ lang }},
+  quantity      = {{ quantity }},
+  price_jpy     = {{ price_jpy }},
+  purchase_date = {{ purchase_date }},
+  store         = {{ store }},
+  notes         = {{ notes }},
+  review_status = {{ review_status }}
+where id = {{ id }};

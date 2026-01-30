@@ -1,0 +1,12 @@
+select
+  id,
+  received_at,
+  source_system,
+  raw_from,
+  raw_subject,
+  raw_body_text,
+  parse_status,
+  parse_error,
+  order_no
+from public.purchase_sources
+where id = '{{ tbl_sources.selectedRow.id }}';
